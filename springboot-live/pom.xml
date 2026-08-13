@@ -48,7 +48,7 @@
         <dependency>
             <groupId>io.minio</groupId>
             <artifactId>minio</artifactId>
-            <version>8.4.6</version>
+            <version>8.6.0</version>
         </dependency>
 
         <!-- FFmpeg 封装库 -->
@@ -68,7 +68,7 @@
         <dependency>
             <groupId>cn.hutool</groupId>
             <artifactId>hutool-all</artifactId>
-            <version>5.8.26</version>
+            <version>5.8.47</version>
         </dependency>
 
         <!-- Lombok -->
